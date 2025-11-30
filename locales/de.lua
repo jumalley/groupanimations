@@ -1,0 +1,22 @@
+return {
+    target_label = "Gruppenanimationen",
+    dialog_title = "Gruppenanimations-Konfiguration",
+    distance_label = "Entfernung für Gruppenanimationen",
+    distance_description = "Geben Sie den Radius ein, in dem Gruppenanimationen stattfinden.",
+    group_animation = "Gruppenanimation",
+    no_players_nearby = "Keine Spieler in der Nähe für eine Gruppenanimation",
+    choose_animation = "Wähle eine Animation",
+    popular_emotes = "Beliebte Animationen",
+    custom_emote_label = "Oder geben Sie einen benutzerdefinierten Emote-Namen ein",
+    custom_emote_description = "Leer lassen, um die obige Auswahl zu verwenden",
+    sending_invitations = "Einladungen werden gesendet...",
+    invitation_header = "Einladung zur Gruppenanimation",
+    invitation_content = "Sie wurden eingeladen, an folgender Gruppenanimation teilzunehmen: \"%s\".\n\nMöchten Sie teilnehmen?",
+    yes = "Ja",
+    no = "Nein",
+    emote_dance = "Tanzen",
+    emote_twerk = "Twerken",
+    emote_sitchair = "Hinsetzen",
+    emote_wave = "Winken",
+    emote_clap = "Klatschen"
+}

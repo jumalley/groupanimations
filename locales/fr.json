@@ -1,0 +1,22 @@
+{
+  "target_label": "Animations de groupe",
+  "dialog_title": "Configuration de l'animation de groupe",
+  "distance_label": "Distance pour les animations de groupe",
+  "distance_description": "Entrez le rayon dans lequel les animations de groupe auront lieu.",
+  "group_animation": "Animation de groupe",
+  "no_players_nearby": "Aucun joueur à proximité pour une animation de groupe",
+  "choose_animation": "Choisissez une Animation",
+  "popular_emotes": "Animations populaires",
+  "custom_emote_label": "Ou entrez un nom d'emote personnalisé",
+  "custom_emote_description": "Laissez vide pour utiliser la sélection ci-dessus",
+  "sending_invitations": "Envoi des invitations...",
+  "invitation_header": "Invitation à Participer à une Animation de Groupe",
+  "invitation_content": "Vous avez été invité à participer à l'animation de groupe suivante : \"%s\".\n\nVoulez-vous participer?",
+  "yes": "Oui",
+  "no": "Non",
+  "emote_dance": "Danse",
+  "emote_twerk": "Twerk",
+  "emote_sitchair": "S'asseoir",
+  "emote_wave": "Salut",
+  "emote_clap": "Applaudir"
+}
